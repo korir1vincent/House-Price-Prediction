@@ -1,0 +1,21 @@
+size_sqft,bedrooms,bathrooms,floors,age,location_score,garage_spaces,lot_size,neighborhood,house_type,condition,price
+850,2,1,1,15,3,1,1200,Basic,Apartment,Fair,145000
+950,2,1,1,12,3,1,1400,Basic,Apartment,Good,158000
+1100,2,2,1,10,4,1,1800,Average,Townhouse,Good,190000
+1250,3,2,1,8,4,2,2200,Average,Townhouse,Good,225000
+1400,3,2,2,7,4,2,2500,Average,Detached,Very Good,255000
+1600,3,3,2,6,5,2,3000,Good,Detached,Very Good,310000
+1800,3,3,2,5,5,2,3500,Good,Detached,Excellent,345000
+2000,4,3,2,4,5,2,4000,Good,Detached,Excellent,385000
+2200,4,3,2,3,5,3,4500,Premium,Detached,Excellent,430000
+2400,4,4,2,2,5,3,5000,Premium,Detached,Excellent,480000
+2600,4,4,3,2,5,3,5500,Premium,Detached,Excellent,520000
+2800,5,4,3,,5,3,6000,Premium,Detached,Excellent,560000
+3000,5,4,3,,5,3,6500,Luxury,Detached,Excellent,610000
+3300,5,5,3,1,5,4,7200,Luxury,Villa,Excellent,680000
+3600,5,5,3,0,5,4,8000,Luxury,Villa,Excellent,750000
+3900,6,5,3,0,5,4,9000,Luxury,Villa,Excellent,820000
+4200,6,6,3,0,5,5,10000,Luxury,Villa,Excellent,900000
+4500,6,6,3,0,5,5,11000,Luxury,Villa,Excellent,980000
+4800,7,6,3,0,5,5,12000,Luxury,Villa,Excellent,1050000
+5200,7,7,3,0,5,6,14000,Luxury,Villa,Excellent,1200000
